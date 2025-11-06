@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brilla Mamá – Embarazo con SOP</title>
+  <style>
+    :root{
+      --pink:#ff8fb1; --mint:#9fe6d0; --soft:#fff7f9; --accent:#d43f6b; --card:#ffffff;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--soft); color:#222}
+    header{background:linear-gradient(135deg,var(--pink),#ffd6e5); padding:3rem 1rem; text-align:center}
+    header h1{margin:0;font-size:2.1rem; color:white}
+    header p{margin:.6rem 0 0;color:#fff9fb}
+    nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:.75rem;background:rgba(255,214,229,.6)}
+    nav a{padding:.5rem 1rem;border-radius:999px;background:transparent;color:var(--accent);text-decoration:none;font-weight:600}
+    main{max-width:var(--maxw);margin:2rem auto;padding:0 1rem}
+
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem}
+    .col-8{grid-column:span 8}
+    .col-4{grid-column:span 4}
+    .card{background:var(--card);padding:1.25rem;border-radius:14px;box-shadow:0 6px 18px rgba(20,20,40,.06)}
+    h2{color:var(--accent);margin-top:0}
+
+    /* Illustration */
+    .hero-illus{display:flex;justify-content:center;gap:1rem;align-items:center}
+    .bubble{width:140px;height:140px;border-radius:50%;background:linear-gradient(180deg,var(--mint),#bff3e6);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.06);transform-origin:center;animation:float 6s ease-in-out infinite}
+    @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-12px)}100%{transform:translateY(0)}}
+    svg.icon{width:60px;height:60px}
+
+    /* Blog list */
+    .blog-item{display:flex;gap:.75rem;align-items:flex-start}
+    .blog-thumb{width:96px;height:72px;background:linear-gradient(135deg,#ffe6ef,#fff2f5);border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+
+    /* Quiz styling */
+    .quiz-row{display:flex;flex-direction:column;gap:.6rem}
+    label{display:flex;gap:.6rem;align-items:center}
+    input[type=radio]{accent-color:var(--accent)}
+    .btn{background:var(--accent);color:white;padding:.6rem 1rem;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .muted{color:#666;font-size:.95rem}
+
+    /* Videos */
+    .video-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    iframe{width:100%;height:220px;border-radius:10px;border:0}
+
+    /* Responsive */
+    @media(max-width:900px){.col-8,.col-4{grid-column:span 12}.video-grid{grid-template-columns:1fr}}
+
+    footer{padding:1.25rem;text-align:center;background:rgba(255,214,229,.35);margin-top:2rem;border-top:1px solid rgba(212,63,107,.06)}
+
+    /* small animations */
+    .fade-in{animation:appear .9s ease both}
+    @keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+    .pill{display:inline-block;padding:.25rem .6rem;border-radius:999px;background:#fff;color:var(--accent);font-weight:700;border:1px solid rgba(212,63,107,.08)}
+
+    /* result box */
+    .result{padding:1rem;border-radius:10px;background:linear-gradient(180deg,#fff,#fffbfc);border:1px solid rgba(0,0,0,.04)}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌸 Brilla Mamá</h1>
+    <p>Embarazo con SOP — guía, apoyo y herramientas interactivas para cuidarte y acompañarte</p>
+    <div style="margin-top:1rem" class="hero-illus">
+      <div class="bubble" title="Cuidado">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8 2 4 4 4 8c0 6 8 12 8 12s8-6 8-12c0-4-4-6-8-6z" stroke="#fff" stroke-width="1.2"/></svg>
+      </div>
+      <div style="max-width:520px;text-align:left">
+        <h2 style="margin-bottom:.2rem">Tu bienestar, tu calma, tu camino</h2>
+        <p class="muted">Información basada en evidencia, recursos descargables y actividades interactivas para acompañar tu embarazo con SOP.</p>
+        <div style="margin-top:.6rem"><a class="pill" href="#cuestionario">Comienza el test</a></div>
+      </div>
+    </div>
+  </header>
+
+  <nav style="">
+    <a href="#info">Información</a>
+    <a href="#autocuidado">Autocuidado</a>
+    <a href="#familia">Familia</a>
+    <a href="#blogs">Blog</a>
+    <a href="#videos">Videos</a>
+    <a href="#cuestionario">Cuestionarios</a>
+  </nav>
+
+  <main>
+    <section id="info" class="card fade-in" style="margin-bottom:1rem">
+      <h2>¿Qué es el SOP y qué implica en el embarazo?</h2>
+      <p class="muted">El Síndrome de Ovario Poliquístico (SOP) es un trastorno hormonal que puede afectar la ovulación, el metabolismo y el equilibrio hormonal. En el embarazo se asocia a un mayor riesgo de <strong>diabetes gestacional</strong>, <strong>preeclampsia</strong> y, en algunos casos, <strong>aborto temprano</strong>. La clave es el control: detección precoz, estilo de vida y acompañamiento profesional.</p>
+
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1rem">
+        <div style="flex:1;min-width:220px" class="card">
+          <h4>Riesgos más frecuentes</h4>
+          <ul>
+            <li>Diabetes gestacional</li>
+            <li>Hipertensión / Preeclampsia</li>
+            <li>Aborto en 1er trimestre (en algunos casos)</li>
+            <li>Necesidad de un seguimiento prenatal más estrecho</li>
+          </ul>
+        </div>
+
+        <div style="flex:1;min-width:220px" class="card">
+          <h4>Qué puedes controlar</h4>
+          <ul>
+            <li>Peso y actividad física</li>
+            <li>Alimentación equilibrada</li>
+            <li>Controles médicos regulares</li>
+            <li>Salud mental y redes de apoyo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="autocuidado" class="grid" style="margin-bottom:1rem">
+      <div class="col-8">
+        <div class="card fade-in">
+          <h2>Autocuidado: físico y emocional</h2>
+          <p class="muted">Pequeños cambios sostenibles tienen gran impacto. Aquí tienes un plan práctico.</p>
+
+          <h4>Plan semanal práctico Genralizado </h4>
+          <ol>
+            <li>Caminar 20–30 min al día (modular según energía)</li>
+            <li>3 comidas equilibradas + 1–2 snacks saludables</li>
+            <li>Ejercicios prenatales 2–3 veces por semana (yoga o pilates)</li>
+            <li>Rutina de sueño: acostarse y despertarse a horas similares</li>
+            <li>Minutos de respiración diaria: 5–10 min</li>
+            <li>Saca un rato para cuidarte leyendo o haciendo un skincare o cualquier cosa que te relaje</li>
+          </ol>
+
+          <h4>Recursos descargables</h4>
+          <p class="muted">(PDFs disponibles para imprimir en la sección de recursos del dossier)</p>
+        </div>
+
+        <div class="card fade-in" style="margin-top:1rem">
+          <h3>Cuidados concretos según síntoma</h3>
+          <p><strong>Náuseas:</strong> comidas pequeñas, jengibre, evitar olores intensos.</p>
+          <p><strong>Cansancio:</strong> fraccionar tareas, descansar, priorizar.</p>
+          <p><strong>Control de azúcar:</strong> reducir azúcares simples, fibra, proteínas en cada comida.</p>
+        </div>
+      </div>
+
+      <div class="col-4">
+       <div class="card fade-in">
+          <h3>Ilustración interactiva</h3>
+          <p class="muted">Toca las zonas para ver tips rápidos</p>
+          <!-- Simple SVG clickable illustration -->
+          <svg viewBox="0 0 300 200" style="width:100%;height:auto;border-radius:8px">
+            <rect x="0" y="0" width="300" height="200" fill="#fff" rx="8"/>
+            <circle cx="80" cy="80" r="30" fill="#ffd6e5" stroke="#ffb2d0" onclick="showTip('respira')" style="cursor:pointer"/>
+            <circle cx="220" cy="80" r="30" fill="#9fe6d0" stroke="#8be0c9" onclick="showTip('camina')" style="cursor:pointer"/>
+            <circle cx="150" cy="140" r="28" fill="#fff3d6" stroke="#ffe2a8" onclick="showTip('come')" style="cursor:pointer"/>
+            <text x="80" y="80" text-anchor="middle" alignment-baseline="central" font-size="12" fill="#a12f55">Respira</text>
+            <text x="220" y="80" text-anchor="middle" alignment-baseline="central" font-size="12" fill="#1f6f5e">Camina</text>
+            <text x="150" y="140" text-anchor="middle" alignment-baseline="central" font-size="12" fill="#a56a00">Come</text>
+          </svg>
+          <div id="tip" style="margin-top:.6rem" class="muted">Haz clic en un círculo para ver un consejo.</div>
+        </div>
+
+        <div class="card fade-in" style="margin-top:1rem">
+          <h3>Test rápido</h3>
+          <p class="muted">¿Necesitas apoyo inmediato? Usa el test avanzado en la sección de cuestionarios.</p>
+          <a class="btn" href="#cuestionario">Ir al cuestionario</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="familia" class="card fade-in" style="margin-bottom:1rem">
+      <h2>Cómo puede ayudar la familia</h2>
+      <p class="muted">El apoyo práctico y emocional reduce el estrés de la embarazada y mejora resultados.</p>
+      <ul>
+        <li>Acompañar a citas y tomar notas.</li>
+        <li>Preparar comidas sencillas y nutritivas.</li>
+        <li>Ofrecer tiempo para descanso y autocuidado.</li>
+        <li>Validar emociones: «Te escucho».</li>
+      </ul>
+    </section>
+
+    <section id="blogs" class="card fade-in" style="margin-bottom:1rem">
+      <h2>Blog — historias y consejos</h2>
+      <div class="blog-item" style="margin-bottom:.75rem">
+        <div class="blog-thumb">1</div>
+        <section id="blogs" class="card fade-in" style="margin-bottom:1rem">
+
+      <h4 style="margin:0">Mi segundo trimestre con SOP</h4>
+      <p class="muted" style="margin:.2rem 0">Una mamá cuenta cómo organizar su día y pedir ayuda. <a href="#">Leer más</a></p>
+        <p class="muted">Durante el segundo trimestre, es normal que aparezca más energía y menos náuseas. Esta mamá recomienda planificar tareas del hogar, preparar comidas con anticipación y usar aplicaciones de recordatorios para citas médicas. También enfatiza la importancia de la comunicación abierta con la pareja y la familia para recibir apoyo emocional y práctico.</p>
+        <p class="muted">Además, sugiere llevar un diario de síntomas y emociones para identificar patrones y anticipar necesidades. Mantener rutinas flexibles, incluir tiempos de descanso y pequeños momentos de placer como leer o escuchar música ayudan a mantener el bienestar emocional.</p>
+     </div>
+    </div>
+
+     <div class="blog-item" style="margin-bottom:.75rem">
+     <div class="blog-thumb">2</div>
+    <div>
+     <h4 style="margin:0">Alimentación práctica para embarazadas con SOP</h4>
+     <p class="muted" style="margin:.2rem 0">Ideas de menus sencillos y tabla de compras. <a href="#">Leer más</a></p>
+      <p class="muted">Se recomienda priorizar proteínas magras, verduras y frutas, limitar azúcares simples y grasas saturadas. Planificar comidas semanales, preparar snacks saludables y mantener la hidratación constante ayuda a mantener los niveles de azúcar estables y a reducir molestias comunes como la fatiga y náuseas. También sugiere incluir alimentos ricos en fibra para favorecer la digestión.</p>
+     <p class="muted">Para mayor facilidad, propone listas de compras semanales, técnicas de batch cooking y la creación de un calendario de comidas. Esto permite anticipar los alimentos disponibles y evita recurrir a opciones menos saludables en momentos de prisa o cansancio.</p>
+   </div>
+  </div>
+
+    <div class="blog-item">
+    <div class="blog-thumb">3</div>
+  <div>
+    <h4 style="margin:0">Respiración y calma en 10 minutos</h4>
+     <p class="muted" style="margin:.2rem 0">Guía para matronas y parejas. <a href="#">Leer más</a></p>
+       <p class="muted">Ejercicios simples de respiración profunda ayudan a reducir la ansiedad y el estrés. La técnica 4-4-4 (inhalar 4s, mantener 4s, exhalar 4s) repetida varias veces puede mejorar la concentración y favorecer un estado de calma. Se recomienda practicar por la mañana y antes de dormir, y realizar acompañamiento con la pareja para crear un ambiente de apoyo mutuo.</p>
+       <p class="muted">También se sugiere integrar meditación guiada, visualizaciones positivas y estiramientos suaves antes de la respiración. Esto potencia la relajación y permite a la pareja participar activamente en la experiencia, fomentando conexión y soporte emocional.</p>
+   </div>
+  </div>
+
+</section>
+
+    <section id="cuestionario" class="card fade-in" style="margin-bottom:1rem">
+      <h2>Cuestionario avanzado — Ruta del Bienestar</h2>
+      <p class="muted">Responde con honestidad. Al final obtendrás una recomendación personalizada y recursos.</p>
+
+      <form id="quizForm">
+        <div class="quiz-row">
+          <p><strong>1. ¿Con qué frecuencia te sientes ansiosa o abrumada?</strong></p>
+          <label><input type="radio" name="q1" value="0" required> Rara vez</label>
+          <label><input type="radio" name="q1" value="1"> Algunas veces</label>
+          <label><input type="radio" name="q1" value="2"> Frecuentemente</label>
+          <label><input type="radio" name="q1" value="3"> Casi siempre</label>
+        </div>
+
+        <div class="quiz-row">
+          <p><strong>2. ¿Tienes apoyo práctico en casa (cocina, compras, limpieza)?</strong></p>
+          <label><input type="radio" name="q2" value="0" required> Sí, suficiente</label>
+          <label><input type="radio" name="q2" value="1"> Parcialmente</label>
+          <label><input type="radio" name="q2" value="2"> Muy poco</label>
+        </div>
+
+        <div class="quiz-row">
+          <p><strong>3. ¿Cómo describirías tu alimentación durante la gestación?</strong></p>
+          <label><input type="radio" name="q3" value="0" required> Balanceada</label>
+          <label><input type="radio" name="q3" value="1"> Irregular</label>
+          <label><input type="radio" name="q3" value="2"> Mayormente antojos o náuseas</label>
+        </div>
+
+        <div class="quiz-row">
+          <p><strong>4. ¿Has tenido controles de glucosa o diabetes gestacional?</strong></p>
+          <label><input type="radio" name="q4" value="0" required> Sí, normales</label>
+          <label><input type="radio" name="q4" value="1"> Alterados o en seguimiento</label>
+          <label><input type="radio" name="q4" value="2"> No he hecho pruebas</label>
+        </div>
+
+        <div class="quiz-row">
+          <p><strong>5. ¿Cómo calificas tu sueño?</strong></p>
+          <label><input type="radio" name="q5" value="0" required> Buen descanso</label>
+          <label><input type="radio" name="q5" value="1"> Interrumpido</label>
+          <label><input type="radio" name="q5" value="2"> Pobre/insuficiente</label>
+        </div>
+
+        <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+          <button type="button" class="btn" onclick="evaluateQuiz()">Obtener recomendación</button>
+          <button type="reset" class="btn" style="background:#aaa">Reiniciar</button>
+        </div>
+      </form>
+
+      <div id="quizResult" style="margin-top:1rem"></div>
+    </section>
+
+    <section id="resources" class="card fade-in" style="margin-bottom:1rem">
+      <h2>Recursos y materiales descargables</h2>
+      <p class="muted">Descarga guías, folletos y PDFs listos para imprimir o compartir con tu centro de salud.</p>
+      <ul>
+        <li><a href="https://www.youtube.com/embed/cDBiuvq_Z7A" target="_blank"> Video testimonio mama con SOP </a></li>
+        <li><a href="https://www.youtube.com/embed/u_iwTVVBdHg" target="_blank"> Video para entender como concebir con SOP </a></li>
+        <li><a href="https://www.youtube.com/embed/I7Fnn0RAOGI" target="_blank"> Video para entender como ovulamos con SOP </a></li>
+        <li><a href="https://www.tiktok.com/@dra.fertilidad/video/7522893330930322706" target="_blank"> video Dra. Fertilidad</a></li>
+        <li><a href="#">Guía para mujeres (PDF)</a></li>
+        <li><a href="#">Guía para familiares (PDF)</a></li>
+        <li><a href="#">Dossier de campaña (PDF)</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Brilla Mamá — Si necesitas ayuda urgente, contacta con tu servicio de salud local.</p>
+  </footer>
+
+  <script>
+    function showTip(key){
+      const tips={
+        respira:'Respira 4-4-4: inhala 4s, aguanta 4s, exhala 4s. Repite 5 veces.',
+        camina:'Una caminata corta (10–20 min) mejora el ánimo y la circulación.',
+        come:'Comidas pequeñas y balanceadas: proteína + fibra en cada plato.'
+      };
+      document.getElementById('tip').innerText = tips[key] || '';
+    }
+
+    function evaluateQuiz(){
+      const form = document.getElementById('quizForm');
+      const data = new FormData(form);
+      let total = 0;
+      for(let i=1;i<=5;i++){ const v = parseInt(data.get('q'+i)); if(!isNaN(v)) total += v; }
+
+      const resultBox = document.getElementById('quizResult');
+      resultBox.innerHTML = '';
+
+      const resultDiv = document.createElement('div');
+      resultDiv.className = 'result';
+
+      if(total <= 2){
+        resultDiv.innerHTML = `<h3>Ruta: Bienestar Activo</h3><p class="muted">Tienes señales de buena adaptación. Mantén hábitos, revisa controles rutinarios y comparte recursos con tu familia.</p><ul><li>Seguir plan semanal</li><li>Revisión médica cada trimestre</li><li>Recursos: plan de comidas y ejercicios suaves</li></ul>`;
+      } else if(total <=6){
+        resultDiv.innerHTML = `<h3>Ruta: Ajustes y Apoyo</h3><p class="muted">Recomendamos reforzar el autocuidado y aumentar apoyo familiar. Considera sesiones breves con nutricionista o matrona.</p><ul><li>Sesión con matrona (1–2 visitas)</li><li>Plan de comidas simple</li><li>Tecnicas de respiración diarias</li></ul>`;
+      } else if(total <=10){
+        resultDiv.innerHTML = `<h3>Ruta: Apoyo Profesional Recomendado</h3><p class="muted">Tus respuestas muestran cargas importantes. Contacta a tu profesional y valora apoyo psicológico o seguimiento endocrinológico.</p><ul><li>Cita con obstetra/matrona</li><li>Evaluación de glucosa</li><li>Apoyo psicológico breve</li></ul>`;
+      } else {
+        resultDiv.innerHTML = `<h3>Ruta: Atención Prioritaria</h3><p class="muted">Considera contacto urgente con tu equipo de salud. Se sugiere evaluación completa y plan de acompañamiento cercano.</p><ul><li>Contacto inmediato con servicio de salud</li><li>Soporte familiar inmediato</li><li>Plan de cuidados intensificado</li></ul>`;
+      }
+
+      // Suggestions and downloadable material links (placeholders)
+      const more = document.createElement('p'); more.className='muted'; more.innerHTML = '¿Quieres que te enviemos los recursos por email o compartirlos con tu matrona? Contacta al centro.';
+      resultDiv.appendChild(more);
+
+      resultBox.appendChild(resultDiv);
+      resultDiv.scrollIntoView({behavior:'smooth'});
+    }
+  </script>
+</body>
+</html>
